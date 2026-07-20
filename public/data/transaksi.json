@@ -1,0 +1,10 @@
+[
+  { "id": "tx1", "itemId": "1", "type": "inbound", "qty": 50, "unitCost": 280000, "date": "2023-10-01T10:00:00Z", "referenceId": "INV-001" },
+  { "id": "tx2", "itemId": "1", "type": "inbound", "qty": 20, "unitCost": 285000, "date": "2023-10-15T10:00:00Z", "referenceId": "INV-002" },
+  { "id": "tx3", "itemId": "1", "type": "outbound", "qty": 25, "unitCost": 0, "date": "2023-10-20T10:00:00Z", "referenceId": "OUT-001" }, 
+  { "id": "tx4", "itemId": "3", "type": "inbound", "qty": 20, "unitCost": 170000, "date": "2023-10-05T10:00:00Z", "referenceId": "INV-003" },
+  { "id": "tx5", "itemId": "3", "type": "inbound", "qty": 10, "unitCost": 175000, "date": "2023-10-18T10:00:00Z", "referenceId": "INV-004" },
+  { "id": "tx6", "itemId": "3", "type": "outbound", "qty": 15, "unitCost": 0, "date": "2023-10-22T10:00:00Z", "referenceId": "OUT-002" },
+  { "id": "tx7", "itemId": "4", "type": "inbound", "qty": 10, "unitCost": 450000, "date": "2023-10-05T10:00:00Z", "referenceId": "INV-003" },
+  { "id": "tx8", "itemId": "4", "type": "outbound", "qty": 2, "unitCost": 0, "date": "2023-10-22T10:00:00Z", "referenceId": "OUT-002" }
+]
